@@ -1,0 +1,12 @@
+# Byggfiler
+bin/
+obj/
+*.o
+
+# Loggfiler
+*.log
+
+# Editor backup files
+*~
+*.swp
+*.swo
